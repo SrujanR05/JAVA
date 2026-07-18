@@ -7,7 +7,7 @@
 //Calculate the result according to the operation given and display it to the user.    
 
 
-
+// BASIC CALCULATOR
 
 import java.util.*;
 public class HW1 {
