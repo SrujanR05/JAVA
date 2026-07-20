@@ -10,32 +10,37 @@
 // BASIC CALCULATOR
 
 import java.util.*;
-public class HW1 {
+
+public class HW1{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
-        
-        System.out.println("Enter first number");
+
+        System.out.println("Enter first number: ");
         int a = sc.nextInt();
 
-        System.out.println("Enter second number");
+        System.out.println("Enter second number: ");
         int b = sc.nextInt();
 
         System.out.println("Enter your choice");
         int choice = sc.nextInt();
 
         switch(choice){
-            case 1 : System.out.println("Result = " + (a + b));
+            case 1 : System.out.println("Result ="+(a+b));
             break;
-            case 2 : System.out.println("Result = " + (a - b));
-            break;
-            case 3 : System.out.println("Result = " + (a * b));
-            break;
-            case 4 : System.out.println("Result = " + (a / b));
-            break;
-            case 5 : System.out.println("Result = " + (a % b));
-            break;
-            default : System.out.println("invalid choice");
 
+            case 2 : System.out.println("Result ="+(a-b));
+            break;
+
+            case 3 : System.out.println("Result ="+(a*b));
+            break;
+
+            case 4 : System.out.println("Result ="+(a/b));
+            break;
+
+            case 5 : System.out.println("Result ="+(a%b));
+            break;
+
+            default : System.out.println("invalid choice");
         }
-        }
+    }
     }
