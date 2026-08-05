@@ -1,62 +1,87 @@
-# Java Basics ☕
+# ☕ Java Programming
 
-Welcome to my **Java Basics** repository!
-
-This repository contains my Java practice programs and exercises as I learn the core concepts of Java programming. It serves as a record of my learning journey and helps me strengthen my programming fundamentals.
+Welcome to my Java Programming repository! This repository contains Java programs that I have practiced while learning core Java concepts. It is organized to help me strengthen my programming fundamentals and problem-solving skills.
 
 ## 📚 Topics Covered
 
+* Java Basics
 * Variables and Data Types
 * Input and Output (`Scanner`)
 * Operators
-* Conditional Statements
-
-  * `if`
-  * `if-else`
-  * `else-if`
-  * `switch`
-* Loops
-
-  * `for` loop
-  * `while` loop
-  * `do-while` loop
-* Pattern Printing
-* Basic Problem Solving
-* Practice Programs
-
-## 📂 Repository Contents
-
-This repository includes programs such as:
-
-* Basic Java Programs
-* Conditional Statement Examples
-* Switch Case Programs
-* Calculator using Switch
-* Month Name Program
-* Loop Examples
-* Number-Based Problems
-* Pattern Printing Programs
-* Homework and Practice Questions
+* Conditional Statements (`if`, `if-else`, `switch`)
+* Loops (`for`, `while`, `do-while`)
+* Nested Loops
+* Pattern Programs
+* Number Programs
 
 ## 🎯 Purpose
 
 The goal of this repository is to:
 
-* Learn Java from the basics.
-* Build a strong programming foundation.
-* Improve logical thinking and problem-solving skills.
-* Prepare for Data Structures and Algorithms (DSA).
-* Track my Java learning progress on GitHub.
+* Practice Java programming concepts.
+* Improve problem-solving and logical thinking.
+* Build a strong foundation for Data Structures and Algorithms.
+* Prepare for coding interviews and software development roles.
 
 ## 🛠️ Technologies Used
 
 * Java
-* Visual Studio Code
-* Git
-* GitHub
+* JDK 17 or later
+* Visual Studio Code / IntelliJ IDEA
+* Git & GitHub
 
-## 🚀 Learning Journey
+## 🚀 How to Run
 
-I will continue updating this repository as I learn new Java concepts, solve more coding problems, and improve my programming skills.
+1. Clone the repository:
 
-Thank you for visiting my repository! ⭐
+   ```bash
+   git clone https://github.com/SrujanR05/JAVA.git
+   ```
+
+2. Open the project in your preferred Java IDE.
+
+3. Compile a Java file:
+
+   ```bash
+   javac FileName.java
+   ```
+
+4. Run the program:
+
+   ```bash
+   java FileName
+   ```
+
+## 📈 Future Updates
+
+I will continue adding programs on:
+
+* Arrays
+* Functions (Methods)
+* Object-Oriented Programming (OOP)
+* Exception Handling
+* File Handling
+* Collections Framework
+* Data Structures
+* Algorithms
+* Advanced Java
+* JDBC
+* Multithreading
+* Mini Projects
+* Interview Questions
+
+## 🤝 Contributions
+
+This repository is primarily for my learning journey. Suggestions and improvements are always welcome.
+
+## ⭐ Support
+
+If you find this repository helpful, consider giving it a **⭐ Star** on GitHub.
+
+---
+
+### 👨‍💻 Author
+
+**Srujan R**
+
+GitHub: https://github.com/SrujanR05
